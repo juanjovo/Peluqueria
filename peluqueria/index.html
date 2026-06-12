@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Mane — Peluquería & Estética en Medellín</title>
+  <meta name="description" content="Peluquería de autor en Medellín. Cortes, colorimetría y tratamientos que transforman. Agenda tu cita hoy." />
+  <meta property="og:title" content="Studio Mane — Tu mejor versión, en cada corte" />
+  <meta property="og:description" content="Peluquería de autor en Medellín. Cortes, color y tratamientos de alto nivel." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: { DEFAULT: '#120D1F', light: '#1E1535' },
+            violeta:  { DEFAULT: '#7B5EA7', light: '#9B7EC8' },
+            dorado:   { DEFAULT: '#C9A96E', light: '#DFC190' },
+            perla:    { DEFAULT: '#FAF8FF', dark: '#F0ECFC' },
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            body:    ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Studio Mane",
+    "description": "Peluquería y estética de autor en Medellín",
+    "telephone": "<!-- TODO: teléfono -->",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "<!-- TODO: dirección -->",
+      "addressLocality": "Medellín",
+      "addressCountry": "CO"
+    },
+    "priceRange": "$$$",
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"09:00","closes":"18:00"}
+    ]
+  }
+  </script>
+  <!-- TODO: insertar ID de medición GA4 del cliente -->
+</head>
+<body class="font-body bg-perla text-midnight overflow-x-hidden">
+
+  <!-- HEADER -->
+  <header id="header" class="fixed inset-x-0 top-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="#inicio" class="logo-text" aria-label="Studio Mane — inicio">
+        Studio <span class="text-dorado">Mane</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-10" aria-label="Menú principal">
+        <a href="#servicios"   class="nav-link">Servicios</a>
+        <a href="#galeria"     class="nav-link">Galería</a>
+        <a href="#equipo"      class="nav-link">El equipo</a>
+        <a href="#resenas"     class="nav-link">Reseñas</a>
+        <a href="#agendar"     class="btn-nav" id="cta-nav-agendar">Agendar cita</a>
+      </nav>
+      <button id="menu-toggle" class="md:hidden p-2 text-perla" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-midnight border-t border-dorado/20">
+      <nav class="flex flex-col px-6 py-5 gap-3" aria-label="Menú móvil">
+        <a href="#servicios" class="mobile-link">Servicios</a>
+        <a href="#galeria"   class="mobile-link">Galería</a>
+        <a href="#equipo"    class="mobile-link">El equipo</a>
+        <a href="#resenas"   class="mobile-link">Reseñas</a>
+        <a href="#agendar"   class="btn-nav mt-3 text-center">Agendar cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section id="inicio" class="hero-split" aria-label="Portada">
+      <!-- Panel izquierdo — texto -->
+      <div class="hero-split__left">
+        <!-- Tijeras decorativas (watermark) -->
+        <svg class="scissors-watermark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <circle cx="30" cy="30" r="18" stroke="currentColor" stroke-width="2.5" fill="none"/>
+          <circle cx="90" cy="30" r="18" stroke="currentColor" stroke-width="2.5" fill="none"/>
+          <line x1="43" y1="43" x2="77" y2="77" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="43" y1="77" x2="77" y2="43" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <div class="hero-split__content">
+          <p class="tag-label text-dorado mb-5 reveal-up">Peluquería de autor · Medellín</p>
+          <h1 class="font-display text-6xl sm:text-7xl md:text-8xl font-bold leading-[0.9] text-perla mb-6 reveal-up" style="animation-delay:.1s">
+            Tu mejor<br /><em class="text-dorado">versión,</em><br />en cada corte
+          </h1>
+          <p class="text-perla/55 text-lg md:text-xl font-light max-w-sm mb-10 reveal-up" style="animation-delay:.2s">
+            Colorimetría de alto nivel, cortes que te definen y tratamientos que transforman. Sin citas vacías, sin resultados genéricos.
+          </p>
+          <div class="flex flex-wrap gap-4 reveal-up" style="animation-delay:.3s">
+            <a href="#agendar" class="btn-hero-primary" id="cta-hero-agendar">Agendar mi cita</a>
+            <a href="#galeria" class="btn-hero-ghost">Ver galería</a>
+          </div>
+        </div>
+      </div>
+      <!-- Panel derecho — imagen -->
+      <div class="hero-split__right">
+        <img
+          src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=80&auto=format&fit=crop&crop=center"
+          alt="Estilista de Studio Mane trabajando en colorimetría"
+          class="hero-split__img"
+          width="900" height="1200"
+        />
+        <div class="hero-split__img-overlay"></div>
+        <div class="hero-badge">
+          <span class="hero-badge__num font-display">+500</span>
+          <span class="hero-badge__label">clientes satisfechas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SERVICIOS ═══ -->
+    <section id="servicios" class="py-28 bg-perla" aria-label="Servicios">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal-up">
+          <span class="tag-label">Lo que hacemos</span>
+          <h2 class="section-heading mt-2">Servicios que marcan diferencia</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">✂</div>
+            <h3 class="service-card__title font-display">Corte & Diseño</h3>
+            <p class="service-card__desc">Corte personalizado según tu forma de cara, tipo de cabello y estilo de vida.</p>
+            <span class="service-card__price">Desde $85k</span>
+          </div>
+          <div class="service-card reveal-up" style="animation-delay:.1s">
+            <div class="service-card__icon" aria-hidden="true">🎨</div>
+            <h3 class="service-card__title font-display">Colorimetría</h3>
+            <p class="service-card__desc">Tintes, mechas, balayage y técnicas de color que duran y cuidan tu cabello.</p>
+            <span class="service-card__price">Desde $180k</span>
+          </div>
+          <div class="service-card service-card--featured reveal-up" style="animation-delay:.2s">
+            <div class="service-card__icon" aria-hidden="true">💆</div>
+            <h3 class="service-card__title font-display">Tratamientos</h3>
+            <p class="service-card__desc">Hidratación profunda, keratina y nutrición capilar con productos de nivel profesional.</p>
+            <span class="service-card__price">Desde $120k</span>
+          </div>
+          <div class="service-card reveal-up" style="animation-delay:.3s">
+            <div class="service-card__icon" aria-hidden="true">💄</div>
+            <h3 class="service-card__title font-display">Peinados</h3>
+            <p class="service-card__desc">Recogidos, ondas y estilos de ocasión para quinceañeras, bodas y eventos.</p>
+            <span class="service-card__price">Desde $95k</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ GALERÍA ═══ -->
+    <section id="galeria" class="py-28 bg-midnight" aria-label="Galería de trabajos">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal-up">
+          <span class="tag-label text-dorado">Nuestros trabajos</span>
+          <h2 class="section-heading text-perla mt-2">El resultado habla por sí solo</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item--tall reveal-up">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&auto=format&fit=crop&crop=top" alt="Balayage dorado en cabello castaño" loading="lazy" width="600" height="900" />
+            <div class="gallery-item__label">Balayage dorado</div>
+          </div>
+          <div class="gallery-item reveal-up" style="animation-delay:.1s">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80&auto=format&fit=crop" alt="Corte bob moderno con mechas" loading="lazy" width="600" height="500" />
+            <div class="gallery-item__label">Bob moderno</div>
+          </div>
+          <div class="gallery-item reveal-up" style="animation-delay:.2s">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80&auto=format&fit=crop" alt="Tratamiento de keratina" loading="lazy" width="600" height="500" />
+            <div class="gallery-item__label">Keratina</div>
+          </div>
+          <div class="gallery-item reveal-up" style="animation-delay:.3s">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80&auto=format&fit=crop" alt="Peinado de novia con flores" loading="lazy" width="600" height="500" />
+            <div class="gallery-item__label">Peinado de novia</div>
+          </div>
+          <div class="gallery-item gallery-item--wide reveal-up" style="animation-delay:.1s">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=900&q=80&auto=format&fit=crop" alt="Interior Studio Mane" loading="lazy" width="900" height="500" />
+            <div class="gallery-item__label">Nuestro studio</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ EQUIPO ═══ -->
+    <section id="equipo" class="py-28 bg-perla-dark" aria-label="El equipo">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal-up">
+          <span class="tag-label">Quiénes somos</span>
+          <h2 class="section-heading mt-2">El equipo detrás de tu look</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <article class="team-card reveal-up">
+            <div class="team-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80&auto=format&fit=crop&crop=face" alt="Estilista principal de Studio Mane" loading="lazy" width="400" height="400" />
+            </div>
+            <h3 class="font-display text-2xl font-semibold text-midnight mt-5 mb-1"><!-- TODO: nombre --></h3>
+            <p class="text-violeta text-sm font-medium mb-3">Directora & Colorista</p>
+            <p class="text-midnight/60 text-sm leading-relaxed">Especialista en colorimetría creativa con más de 8 años transformando melenas en Medellín.</p>
+          </article>
+          <article class="team-card reveal-up" style="animation-delay:.1s">
+            <div class="team-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=80&auto=format&fit=crop&crop=face" alt="Estilista de corte Studio Mane" loading="lazy" width="400" height="400" />
+            </div>
+            <h3 class="font-display text-2xl font-semibold text-midnight mt-5 mb-1"><!-- TODO: nombre --></h3>
+            <p class="text-violeta text-sm font-medium mb-3">Estilista de Corte</p>
+            <p class="text-midnight/60 text-sm leading-relaxed">Arquitecta del cabello. Sus cortes no solo se ven bien, se ven bien todos los días.</p>
+          </article>
+          <article class="team-card reveal-up" style="animation-delay:.2s">
+            <div class="team-card__img-wrap">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80&auto=format&fit=crop&crop=face" alt="Especialista en tratamientos Studio Mane" loading="lazy" width="400" height="400" />
+            </div>
+            <h3 class="font-display text-2xl font-semibold text-midnight mt-5 mb-1"><!-- TODO: nombre --></h3>
+            <p class="text-violeta text-sm font-medium mb-3">Especialista en Tratamientos</p>
+            <p class="text-midnight/60 text-sm leading-relaxed">Devuelve la vida al cabello dañado. Nutrición, hidratación y brillo que se notan desde el primer día.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ RESEÑAS ═══ -->
+    <section id="resenas" class="py-28 bg-perla" aria-label="Reseñas">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal-up">
+          <span class="tag-label">Testimonios</span>
+          <h2 class="section-heading mt-2">Ellas ya lo vivieron</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <blockquote class="review-card reveal-up">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Fui a hacerme un balayage y quedé enamorada. Llevaba años sin sentirme tan segura con mi cabello."</p>
+            <footer class="review-author">— <!-- TODO --> Valentina R. · <cite>Google</cite></footer>
+          </blockquote>
+          <blockquote class="review-card review-card--featured reveal-up" style="animation-delay:.1s">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"El espacio es hermoso, el equipo es superprofesional y el resultado superó todas mis expectativas. 100% recomendado."</p>
+            <footer class="review-author">— <!-- TODO --> Marcela G. · <cite>Google</cite></footer>
+          </blockquote>
+          <blockquote class="review-card reveal-up" style="animation-delay:.2s">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Vine por el corte y me fui con una transformación completa. Mi peinado de novia fue perfecto."</p>
+            <footer class="review-author">— <!-- TODO --> Sofía P. · <cite>Google</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ AGENDAR ═══ -->
+    <section id="agendar" class="py-28 bg-midnight" aria-label="Agendar cita">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="reveal-up">
+          <span class="tag-label text-dorado">Agenda tu cita</span>
+          <h2 class="font-display text-4xl md:text-6xl font-bold text-perla mt-2 mb-4 leading-tight">
+            ¿Lista para <em class="text-dorado">brillar?</em>
+          </h2>
+          <p class="text-perla/50 text-lg mb-10">Escríbenos por WhatsApp y te buscamos el espacio ideal. Sin esperas innecesarias.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="https://wa.me/57XXXXXXXXXX?text=Hola%2C%20vengo%20de%20la%20web%20de%20Studio%20Mane%20y%20quiero%20agendar%20una%20cita" class="btn-whatsapp" id="cta-whatsapp-agendar" aria-label="Agendar cita por WhatsApp">
+              <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Agendar por WhatsApp
+            </a>
+            <a href="tel:+57XXXXXXXXXX" class="btn-ghost-gold" id="cta-tel-agendar" aria-label="Llamar para agendar">Llamar ahora</a>
+          </div>
+          <div class="mt-12 flex flex-wrap justify-center gap-6 text-perla/35 text-xs uppercase tracking-widest">
+            <span>Mar – Vie: 9:00 – 19:00</span>
+            <span>·</span>
+            <span>Sábados: 9:00 – 18:00</span>
+            <span>·</span>
+            <span><!-- TODO: dirección --></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-midnight py-12 px-6 border-t border-perla/10" role="contentinfo">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <p class="font-display text-2xl font-bold text-perla">Studio <span class="text-dorado">Mane</span></p>
+      <p class="text-perla/30 text-xs text-center">© 2024 Studio Mane · Medellín, Colombia · DEMO</p>
+      <div class="flex gap-5">
+        <a href="<!-- TODO -->" class="social-link" aria-label="Instagram"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="<!-- TODO -->" class="social-link" aria-label="TikTok"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.24 8.24 0 004.83 1.55V6.78a4.85 4.85 0 01-1.06-.09z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/57XXXXXXXXXX?text=Hola%2C%20vengo%20de%20la%20web%20de%20Studio%20Mane" class="whatsapp-fab" id="cta-whatsapp-fab" aria-label="Abrir WhatsApp">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
